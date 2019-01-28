@@ -6,7 +6,7 @@
 * Download data from the portal and start hacking. 
 * Open a PR and request review.
 * Make an entry to records.json in the assets folder.
- - If the visualization is another form of an existing visualization, add an entry to existing visualization in the examples section.
- - If it is a new kind of visualization, make a new entry to the records.json
+  * If the visualization is another form of an existing visualization, add an entry to existing visualization in the examples section.
+  * If it is a new kind of visualization, make a new entry to the records.json
 * After review, if everything works well, the prototype would be merged.
 
